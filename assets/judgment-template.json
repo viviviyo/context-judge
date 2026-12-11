@@ -1,0 +1,17 @@
+{
+  "id": "C01-1",
+  "features": ["模板化过渡语", "强调语指向具体结果"],
+  "verdict": "应保留",
+  "context_function": "具体强调",
+  "evidence": {
+    "quote": "候选所在句的逐字片段，必须能在原文中检索到",
+    "locator": "第3段第2句",
+    "anchor_sentence": "候选所在整句，逐字复制",
+    "context_before": "前一句或上一段末句",
+    "context_after": "后一句或下一段首句",
+    "support": "这条依据为什么支持该判断：它承担什么功能，或缺少什么"
+  },
+  "direction": "应保留：写清必须保护的功能；应修改：写清清理什么、保留什么。不写替换稿。",
+  "confidence": "high",
+  "status": "judged"
+}

@@ -1,0 +1,28 @@
+{
+  "skill": "context-judge",
+  "version": "1.0.0",
+  "generated_at": "2026-12-11T17:00:00+08:00",
+  "source": {
+    "path": "environment/cases/C01/input.json",
+    "kind": "docx",
+    "sha256": "填写实际输入哈希"
+  },
+  "commands": [
+    "python scripts/context_judge.py extract <input> --out workfile.json",
+    "python scripts/context_judge.py judge workfile.json --out judgments.json",
+    "python scripts/context_judge.py check workfile.json judgments.json --out check.md",
+    "python scripts/context_judge.py bundle workfile.json judgments.json --outdir <output>"
+  ],
+  "counts": {
+    "candidates": 8,
+    "revise": 4,
+    "keep": 4,
+    "undetermined": 0
+  },
+  "status": "success",
+  "limitations": [
+    "规则初判只覆盖形式信号，最终判断经模型结合上下文复核。",
+    "只判断给定候选，不改写原文、不扩大候选范围。",
+    "未联网，未使用给定材料之外的信息。"
+  ]
+}
