@@ -1,7 +1,7 @@
 {
   "skill": "context-judge",
-  "version": "1.0.0",
-  "generated_at": "2026-12-11T17:03:00+08:00",
+  "version": "2.0.0",
+  "generated_at": "2026-12-11T17:55:07+08:00",
   "source": {
     "path": "examples\\demo\\source.md",
     "kind": "marked-text",

@@ -22,7 +22,7 @@ import zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
 
-VERSION = "1.0.0"
+VERSION = "2.0.0"
 PROTECTED_FUNCTIONS = {"概念界定", "方法顺序", "证据限定", "结论边界", "阴性结果", "设计边界", "目标陈述"}
 VERDICT_KEEP = "应保留"
 VERDICT_REVISE = "应修改"
